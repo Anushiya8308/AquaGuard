@@ -76,3 +76,12 @@ Watch our AquaGuard working prototype:
 
 [Click here to watch the demonstration video]
 https://drive.google.com/file/d/1DXR973cIAa_19Nf-r6Q4M1coqOwbinvA/view?usp=sharing
+
+## Key Features
+
+- Detects water leakage using two water flow sensors.
+- Monitors water flow in real time.
+- Displays water flow readings on an LCD.
+- Produces an audible buzzer alert when leakage is detected.
+- Sends leakage notifications through the Blynk IoT platform.
+- Uses ESP32 for IoT-based monitoring.
