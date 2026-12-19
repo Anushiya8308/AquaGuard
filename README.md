@@ -63,3 +63,9 @@ Future Scope
 Project Status
 
 Hardware prototype and source code available. Further documentation is in progress.
+
+## Project Hardware Setup
+
+The following image shows our AquaGuard hardware prototype.
+
+![AquaGuard Hardware Setup](Hackathon%20photos%20%282%29.jpeg)
