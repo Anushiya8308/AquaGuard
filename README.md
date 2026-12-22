@@ -62,7 +62,7 @@ Future Scope
 
 Project Status
 
-Hardware prototype and source code available. Further documentation is in progress.
+Hardware prototype , source code and Report are available.
 
 ## Project Hardware Setup
 
